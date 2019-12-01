@@ -210,7 +210,7 @@ Makes any hit of any stun value stun enemies. Even Lucifer pins.
 
 Lets you launch or knock away enemies in whatever state. Frost's down state, for example.
 
-###About
+### About
 
 ### Devil May Cry 4 Trainer
 
