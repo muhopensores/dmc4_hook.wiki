@@ -4,7 +4,7 @@
 
 - By default this is C:\Program Files (x86)\Steam\steamapps\common\Devil May Cry 4\
 
-2. Edit `dmc4hook.ini` to your liking. Anything marked `true` will activate without you having to check things in the menu.
+2. Edit `dmc4hook.ini` to your liking. Anything marked `true` will activate without you having to check things in the ingame menu.
 
 - For example, `hide_hud = true` will keep your hud hidden until you manually uncheck it ingame.
 
