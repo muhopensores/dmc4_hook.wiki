@@ -2,7 +2,7 @@
 
 1. Copy `dmc4_hook.dll`, `d3d9.dll`, `dmc4hook.ini` to the DMC4 root folder.
 
-- By default this is C:\Program Files (x86)\Steam\steamapps\common\Devil May Cry 4\
+- By default this is `C:\Program Files (x86)\Steam\steamapps\common\Devil May Cry 4\`
 
 2. Edit `dmc4hook.ini` to your liking. Anything marked `true` will activate without you having to check things in the ingame menu.
 
