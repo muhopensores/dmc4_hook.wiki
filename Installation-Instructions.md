@@ -1,4 +1,4 @@
-*This trainer currently only works on the Vanilla version of the game. A debug version exists but isn't currently being worked on.*
+**This trainer currently only works on the Vanilla version of the game. A debug version exists but isn't currently being worked on.**
 
 1. Copy `dmc4_hook.dll`, `d3d9.dll`, `dmc4hook.ini` to the DMC4 root folder.
 
