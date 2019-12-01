@@ -170,7 +170,7 @@ Type in which BP floor you want to teleport to, then scroll on the second menu c
 
 Teleport to any area by clicking its name.
 
-###Enemy Replacement
+### Enemy Replacement
 
 `Replace X with...`
 
