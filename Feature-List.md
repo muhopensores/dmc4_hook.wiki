@@ -2,13 +2,9 @@
 
 **Some of these changes are very slight and won't be noticeable without particularly high apm sequences. Due to these cheats changing what is possible, please say when you're using something to remove limits when you upload clips!**
 
-# Gameplay
+# Player
 
-### Limit Removal
-
-`Remove Height Restriction`
-
-By default, certain moves are locked behind a height threshold. If you're below that threshold, they cannot be started. This removes that limit.
+## Limit Removal
 
 `Remove Sword/Gun Switch Limits`
 
@@ -28,15 +24,15 @@ By default, there is a short timer that must end before two style switches can b
 
 By default, the Target Switch button does nothing while holding the left stick (or WASD) in a direction. This removes that limit and allows you to target switch whenever.
 
-`Tracking Full House`
+## Height Restriction Removal
 
-If the lock on target is below you (more than 65 degrees), Full House will lock on and track to them like in 3 or 5.
+`Dante`
 
-### Misc
+`Nero`
 
-`Fast Pandora`
+By default, certain moves are locked behind a height threshold. If you're below that threshold, they cannot be started. This removes that limit.
 
-In DT, you can cycle through Pandora's grounded moves faster. This applies that change outside of DT.
+## Misc
 
 `Infinite Air Hike`
 
@@ -46,49 +42,45 @@ Infinite Air Hikes.
 
 Infinite Table Hoppers, only when triggered like usual.
 
-`Enemies DT Instantly`
-
-If you're playing a difficulty where enemies have access to Devil Trigger, they will activate it instantly.
-
-`Enemies Don't DT`
-
-Disables enemy DT on every difficulty.
-
 `Trick Down`
 
 Lets Dante Trick Down with his DMC5 input (back, forward, style).
 
 - If an enemy is directly above Dante, it may register your forward input as a back input and so queue a trick down.
 
-`Enemies Attack Off-Screen`
-
-By default, most enemies won't start attacks unless they're being viewed by the camera. This disables that check.
-
 `Infinite Trick Range`
 
 Removes the limit on how far you can travel when you Trick.
 
-### Selective Cancels
+`Tracking Full House`
+
+If the lock on target is below you (more than 65 degrees), Full House will lock on and track to them like in 3 or 5.
+
+`Fast Pandora`
+
+In DT, you can cycle through Pandora's grounded moves faster. This applies that change outside of DT.
+
+`Fast Speed`
+
+Go from Run to Speed faster, even if you're in battle.
+
+## Selective Cancels
+
+`Ecstasy`
+`Argument`
+`Kick 13`
+`Slash Dimension`
+`Prop`
+`Shock`
+`Omen`
 
 Make certain uncancellable moves of your choice, cancellable.
 
 - More options will be added in future updates, along with timers for more appropriate/legitimate feeling cancel windows.
 
-### Disable Darkslayer Inputs
+# System
 
-`Disable Darkslayer Input Dpad Up`
-
-`Disable Darkslayer Input Dpad Down`
-
-`Disable Darkslayer Input Dpad Left`
-
-`Disable Darkslayer Input Dpad Right`
-
-This disables certain Darkslayer inputs, because you can never remember what Style you're in.
-
-# Options
-
-### System
+## General
 
 `Disable Timer`
 
@@ -124,15 +116,11 @@ At the start of a level, you will spawn as whichever character you didn't pick i
 
 Press and hold the Jump button to walk.
 
-`Faster Sprint Activation`
-
-Go from Run to Speed faster, even if you're in battle.
-
 `Auto Open Sealed Doors & Portals`
 
 Makes the BP Portal appear whenever, and lets you pass Red Seals without killing enemies.
 
-### Game Mode
+## Game Mode
 
 `Difficulty`
 
@@ -146,7 +134,21 @@ Activate it before you start Bloody Palace and you'll be teleported to Stage 20,
 
 Start a mission on LDK with this enabled and you'll face DMD enemies rather than SOS enemies.
 
-### Misc
+`Enemies DT Instantly`
+
+If you're playing a difficulty where enemies have access to Devil Trigger, they will activate it instantly.
+
+`Enemies Don't DT`
+
+Disables enemy DT on every difficulty.
+
+`Enemies Attack Off-Screen`
+
+By default, most enemies won't start attacks unless they're being viewed by the camera. This disables that check.
+
+## Misc
+
+### Speed
 
 `Turbo Value`
 
@@ -158,6 +160,8 @@ Start a mission on LDK with this enabled and you'll face DMD enemies rather than
 
 Allows you to change various game speeds independent of one another.
 
+### Camera
+
 `Camera Height`
 
 `Camera Distance`
@@ -168,9 +172,9 @@ Allows you to change various game speeds independent of one another.
 
 Allows you to change various camera options. Defaults are 170, 550, 520, and 0.2.
 
-# Options 2
+# Environment
 
-### Area Jump
+## Area Jump
 
 `BP Floor`
 
@@ -180,7 +184,7 @@ Type in which BP floor you want to teleport to, then scroll on the second menu c
 
 Teleport to any area by clicking its name.
 
-### Enemy Replacement
+## Enemy Replacement
 
 `Replace X with...`
 
@@ -188,7 +192,7 @@ Replace almost any enemy type by clicking the original enemy followed by the des
 
 # Practice
 
-### General
+## General
 
 `Infinite Health (All)`
 
@@ -206,7 +210,7 @@ Stops only player health from decreasing.
 
 Revive whenever you die, for free.
 
-### Misc
+## Misc
 
 `Berial Daze`
 
@@ -220,9 +224,21 @@ Makes any hit of any stun value stun enemies. Even Lucifer pins.
 
 Lets you launch or knock away enemies in whatever state. Frost's down state, for example.
 
-### About
+## Disable Darkslayer Inputs
 
-### Devil May Cry 4 Trainer
+`Disable Darkslayer Input Dpad Up`
+
+`Disable Darkslayer Input Dpad Down`
+
+`Disable Darkslayer Input Dpad Left`
+
+`Disable Darkslayer Input Dpad Right`
+
+This disables certain Darkslayer inputs, because you can never remember what Style you're in.
+
+## About
+
+## Devil May Cry 4 Trainer
 
 `socks`
 
@@ -230,7 +246,7 @@ Lets you launch or knock away enemies in whatever state. Frost's down state, for
 
 `SSSiyan`
 
-### Special Thanks:
+## Special Thanks:
 
 `cheburrat0r`
 
