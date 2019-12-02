@@ -28,11 +28,11 @@ By default, there is a short timer that must end before two style switches can b
 
 By default, the Target Switch button does nothing while holding the left stick (or WASD) in a direction. This removes that limit and allows you to target switch whenever.
 
-### Other
-
 `Tracking Full House`
 
 If the lock on target is below you (more than 65 degrees), Full House will lock on and track to them like in 3 or 5.
+
+### Misc
 
 `Fast Pandora`
 
@@ -45,6 +45,10 @@ Infinite Air Hikes.
 `Infinite Table Hoppers`
 
 Infinite Table Hoppers, only when triggered like usual.
+
+`Selective Cancels`
+
+Make certain uncancellable moves, cancellable. Current build has a preset, this will change.
 
 `Enemies DT Instantly`
 
@@ -63,6 +67,10 @@ Lets Dante Trick Down with his 5 input (back, forward, style).
 `Enemies Attack Off-Screen`
 
 By default, most enemies won't start attacks unless they're being viewed by the camera. This disables that check.
+
+`Infinite Trick Range`
+
+Removes the limit on how far you can travel when you Trick.
 
 ### Disable Darkslayer Inputs
 
