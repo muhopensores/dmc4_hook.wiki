@@ -10,6 +10,6 @@
 
 - For example, `hide_hud = true` will keep your HUD hidden until you manually uncheck it ingame. Don't forget to save!
 
-3. Run the game. Hit `Delete` on your keyboard to open the menu to change options.
+3. Run the DX9 version of your game. Hit `Delete` on your keyboard to open the menu to change options.
 
 - Changes made here will not save. If you want to keep a change, set the option in `dmc4hook.ini`.
