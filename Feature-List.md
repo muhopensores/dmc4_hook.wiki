@@ -60,7 +60,7 @@ Disables enemy DT on every difficulty.
 
 `Trick Down`
 
-Lets Dante Trick Down with his 5 input (back, forward, style).
+Lets Dante Trick Down with his DMC5 input (back, forward, style).
 
 - If an enemy is directly above Dante, it may register your forward input as a back input and so queue a trick down.
 
