@@ -8,7 +8,7 @@
 
 2. Edit `dmc4hook.ini` to your liking. Anything marked `true` will activate without you having to check things in the ingame menu.
 
-- For example, `hide_hud = true` will keep your HUD hidden until you manually uncheck it ingame.
+- For example, `hide_hud = true` will keep your HUD hidden until you manually uncheck it ingame. Don't forget to save!
 
 3. Run the game. Hit `Delete` on your keyboard to open the menu to change options.
 
