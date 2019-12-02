@@ -1,6 +1,8 @@
 **This trainer currently only works on the Vanilla version of the game. A debug version exists but isn't currently being worked on.**
 
-1. Copy `dmc4_hook.dll`, `d3d9.dll`, `dmc4hook.ini` to the DMC4 root folder.
+0. Download the zip [here](https://github.com/muhopensores/dmc4_hook/wiki/Installation-Instructions/)
+
+1. Copy `dmc4_hook.dll`, `d3d9.dll`, and `dmc4hook.ini` to the DMC4 root folder.
 
 - By default this is `C:\Program Files (x86)\Steam\steamapps\common\Devil May Cry 4\`
 
