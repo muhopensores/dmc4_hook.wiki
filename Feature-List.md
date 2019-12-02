@@ -46,10 +46,6 @@ Infinite Air Hikes.
 
 Infinite Table Hoppers, only when triggered like usual.
 
-`Selective Cancels`
-
-Make certain uncancellable moves, cancellable. Current build has a preset, this will change.
-
 `Enemies DT Instantly`
 
 If you're playing a difficulty where enemies have access to Devil Trigger, they will activate it instantly.
@@ -71,6 +67,12 @@ By default, most enemies won't start attacks unless they're being viewed by the 
 `Infinite Trick Range`
 
 Removes the limit on how far you can travel when you Trick.
+
+### Selective Cancels
+
+Make certain uncancellable moves of your choice, cancellable.
+
+- More options will be added in future updates, along with timers for more appropriate/legitimate feeling cancel windows.
 
 ### Disable Darkslayer Inputs
 
