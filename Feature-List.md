@@ -76,7 +76,7 @@ Go from Run to Speed faster, even if you're in battle.
 
 Make certain uncancellable moves of your choice, cancellable.
 
-- More options will be added in future updates, along with timers for more appropriate/legitimate feeling cancel windows.
+- More options based on requests will be added in future updates, along with timers for more appropriate/legitimate feeling cancel windows.
 
 # System
 
