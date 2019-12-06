@@ -1,5 +1,3 @@
-**The focus of this dll is to allow for options to customize your gameplay experience without having to look through menus or open things alongside your exe.**
-
 **Some of these changes are very slight and won't be noticeable without particularly high apm sequences. Due to these cheats changing what is possible, please say when you're using something to remove limits when you upload clips!**
 
 # Player
