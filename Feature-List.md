@@ -1,5 +1,9 @@
 **Some of these changes are very slight and won't be noticeable without particularly high apm sequences. Due to these cheats changing what is possible, please say when you're using something to remove limits when you upload clips!**
 
+`Borderless Window`
+
+Allows you to play the game in Borderless Window mode.
+
 # Player
 
 ## Limit Removal
@@ -54,6 +58,10 @@ Removes the limit on how far you can travel when you Trick.
 
 If the lock on target is below you (more than 65 degrees), Full House will lock on and track to them like in 3 or 5.
 
+`Instant Honeycomb`
+
+Honeycomb can be used without doing Twosome Time first by pressing Back>Forward>Style.
+
 `Fast Pandora`
 
 In DT, you can cycle through Pandora's grounded moves faster. This applies that change outside of DT.
@@ -61,6 +69,34 @@ In DT, you can cycle through Pandora's grounded moves faster. This applies that 
 `Fast Speed`
 
 Go from Run to Speed faster, even if you're in battle.
+
+`Rose Removes Pins`
+
+Rather than popping pins, Rose will delete them. Good for practicing things that don't use pins.
+
+`No Helmbreaker Knockback`
+
+Helm Breaker + Helm Splitter deal no knockback or knockdown and instead only stun the enemy.
+
+`Easy JC`
+
+JC hitboxes are 1.5x bigger.
+
+`Inf Dreadnought`
+
+Dante's Dreadnought mode is activated and will stay on until this option is unticked.
+
+`Noclip`
+
+You and enemies will ignore walls.
+
+`Skip Pandora`
+
+Skips over Pandora when Gun Switching.
+
+`Inf Sky Stars`
+
+Dante gets infinite Sky Stars.
 
 ## Selective Cancels
 
@@ -146,6 +182,14 @@ By default, most enemies won't start attacks unless they're being viewed by the 
 
 ## Misc
 
+`Focus Patch`
+
+The game will accept controller and keyboard inputs while tabbed out.
+
+`Override FPS Limit`
+
+If your FPS is set to unlocked, this will allow you to change the cap. Some things work differently at certain framerates, so this makes experimentation easier.
+
 ### Speed
 
 `Turbo Value`
@@ -207,6 +251,10 @@ Stops only player health from decreasing.
 `Infinite Revive`
 
 Revive whenever you die, for free.
+
+`Restore Max HP`
+
+Press Lock On + Taunt to restore Max HP to every enemy in the room.
 
 ## Misc
 
