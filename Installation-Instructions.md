@@ -8,4 +8,4 @@
 
 2. Run the DX9 version of your game. Hit `Delete` on your keyboard to open the menu to change options.
 
-- Press `Save Config` to save your current settings. These will be reapplied next time you open the game.
+- Press `Save Config` to save your current settings. Your config will be reapplied next time you open the game.
