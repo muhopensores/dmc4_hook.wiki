@@ -98,6 +98,10 @@ Skips over Pandora when Gun Switching.
 
 Dante gets infinite Sky Stars.
 
+`Force Lucifer`
+
+Forces Lucifer to never unload. This stops rose despawning when you change weapon when landing, but can lead to unintentional Lucifer Glitches. 
+
 ## Selective Cancels
 
 `Ecstasy`
@@ -150,9 +154,13 @@ At the start of a level, you will spawn as whichever character you didn't pick i
 
 Press and hold the Jump button to walk.
 
-`Auto Open Sealed Doors & Portals`
+`Auto Open Seals`
 
 Makes the BP Portal appear whenever, and lets you pass Red Seals without killing enemies.
+
+`Disable Last Enemy Zoom`
+
+Disables the camera zooming when one enemy is left alive.
 
 ## Game Mode
 
