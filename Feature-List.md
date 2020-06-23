@@ -11,7 +11,7 @@ Clicking this will save your current settings. Your settings will be applied nex
 ## Limit Removal
 
 `Remove Sword/Gun Switch Limits`
-By default, there are short timers that must end before two sword or gun switches can be made consecutively. Without this timer, you can swap to distant weapons quickly and more easily do techniques like Shotgun > JC > Ebony & Ivory shot.
+By default, there are short timers that must end before two sword or gun switches can be made consecutively. Without this timer, you can swap to distant weapons quickly and more easily do strings like Shotgun > JC > Ebony & Ivory shot.
 
 `Remove JC Limit`
 By default, there is a short timer that must end before two Jump Cancels can be made consecutively. This cheat removes that timer and allows you to Jump Cancel as often as you want.
