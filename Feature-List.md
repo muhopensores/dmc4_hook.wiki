@@ -6,7 +6,7 @@ Allows you to play the game in Borderless Window mode.
 `Save Config`
 Clicking this will save your current settings. Your settings will be applied next time you open the game.
 
-# Player
+# Character
 
 ## Limit Removal
 
@@ -98,6 +98,97 @@ Make certain uncancellable moves of your choice, cancellable.
 
 - More options based on requests will be added in future updates, along with timers for more appropriate/legitimate feeling cancel windows.
 
+# General
+
+## General
+
+`Player Damage Multiplier`
+Enables or disables a damage multiplier. Less than 1 = you deal less damage, more than 1 = you deal more.
+
+`One Hit Kill`
+Enables one hit kill. This overrides the damage multiplier.
+
+`Infinite Health (All)`
+Stops any entity's health from decreasing.
+
+`Infinite DT`
+Fills your DT Gauge and stops it from decreasing.
+
+`Infinite Player Health`
+Stops only player health from decreasing.
+
+`Infinite Revive`
+Revive whenever you die, for free.
+
+`Restore Max HP`
+Press Lock On + Taunt to restore Max HP to every enemy in the room.
+
+## Game Mode
+
+`Difficulty`
+Changes current Difficulty - Allows Forced Dante Must Die or God Must Die.
+
+`Boss Rush Mode`
+Activate it before you start Bloody Palace and you'll be teleported to Stage 20, 40, etc.
+
+`LDK With DMD`
+Start a mission on LDK with this enabled and you'll face DMD enemies rather than SOS enemies.
+
+`Enemies DT Instantly`
+If you're playing a difficulty where enemies have access to Devil Trigger, they will activate it instantly.
+
+`Enemies Don't DT`
+Disables enemy DT on every difficulty.
+
+`DMD Bloody Palace`
+Forces the ingame version of DMD. Enemies will take longer to DT than with the Game Mode option.
+
+`DMD Level AI`
+Forces enemies to use the ingame DMD AI, even on non DMD difficulties.
+
+`Enemies Attack Off-Screen`
+By default, most enemies won't start attacks unless they're being viewed by the camera. This disables that check.
+
+## Misc
+
+`Berial Daze`
+Sets Berial to his Dazed state. Good for practicing certain things.
+
+`Stun Anything`
+Makes any hit of any stun value stun enemies. Even Lucifer pins.
+
+`Infinite Faust Cloak`
+Faust / Mephisto cloaks become invinsible.
+
+`Remove Launch & Knockaway Armour`
+Lets you launch or knock away enemies in whatever state. Frost's down state, for example.
+
+`Passive Enemies`
+Forces enemies to use their lowest AI. This will completely stop some enemy types from attacking.
+
+## Disable Darkslayer Inputs
+
+`Disable Darkslayer Input Dpad Up`
+`Disable Darkslayer Input Dpad Down`
+`Disable Darkslayer Input Dpad Left`
+`Disable Darkslayer Input Dpad Right`
+Disables certain Darkslayer inputs.
+
+# Environment
+
+## Area Jump
+
+`BP Floor`
+Type in which BP floor you want to teleport to, then scroll on the second menu click the appropriate floor set to trigger the teleport (e.g. Bloody Palace 1-19).
+
+`Room Codes`
+Teleport to any area by clicking its name.
+
+## Enemy Replacement
+
+`Replace X with...`
+Replace almost any enemy type by clicking the original enemy followed by the desired swapped enemy in the dropdown.
+
 # System
 
 ## General
@@ -181,97 +272,6 @@ Allows you to change various camera options.
 
 `Increased Camera Sensitivity`
 Increases the camera rotation speed.
-
-# Environment
-
-## Area Jump
-
-`BP Floor`
-Type in which BP floor you want to teleport to, then scroll on the second menu click the appropriate floor set to trigger the teleport (e.g. Bloody Palace 1-19).
-
-`Room Codes`
-Teleport to any area by clicking its name.
-
-## Enemy Replacement
-
-`Replace X with...`
-Replace almost any enemy type by clicking the original enemy followed by the desired swapped enemy in the dropdown.
-
-# General
-
-## General
-
-`Player Damage Multiplier`
-Enables or disables a damage multiplier. Less than 1 = you deal less damage, more than 1 = you deal more.
-
-`One Hit Kill`
-Enables one hit kill. This overrides the damage multiplier.
-
-`Infinite Health (All)`
-Stops any entity's health from decreasing.
-
-`Infinite DT`
-Fills your DT Gauge and stops it from decreasing.
-
-`Infinite Player Health`
-Stops only player health from decreasing.
-
-`Infinite Revive`
-Revive whenever you die, for free.
-
-`Restore Max HP`
-Press Lock On + Taunt to restore Max HP to every enemy in the room.
-
-## Game Mode
-
-`Difficulty`
-Changes current Difficulty - Allows Forced Dante Must Die or God Must Die.
-
-`Boss Rush Mode`
-Activate it before you start Bloody Palace and you'll be teleported to Stage 20, 40, etc.
-
-`LDK With DMD`
-Start a mission on LDK with this enabled and you'll face DMD enemies rather than SOS enemies.
-
-`Enemies DT Instantly`
-If you're playing a difficulty where enemies have access to Devil Trigger, they will activate it instantly.
-
-`Enemies Don't DT`
-Disables enemy DT on every difficulty.
-
-`DMD Bloody Palace`
-Forces the ingame version of DMD. Enemies will take longer to DT than with the Game Mode option.
-
-`DMD Level AI`
-Forces enemies to use the ingame DMD AI, even on non DMD difficulties.
-
-`Enemies Attack Off-Screen`
-By default, most enemies won't start attacks unless they're being viewed by the camera. This disables that check.
-
-## Misc
-
-`Berial Daze`
-Sets Berial to his Dazed state. Good for practicing certain things.
-
-`Stun Anything`
-Makes any hit of any stun value stun enemies. Even Lucifer pins.
-
-`Infinite Faust Cloak`
-Faust / Mephisto cloaks become invinsible.
-
-`Remove Launch & Knockaway Armour`
-Lets you launch or knock away enemies in whatever state. Frost's down state, for example.
-
-`Passive Enemies`
-Forces enemies to use their lowest AI. This will completely stop some enemy types from attacking.
-
-## Disable Darkslayer Inputs
-
-`Disable Darkslayer Input Dpad Up`
-`Disable Darkslayer Input Dpad Down`
-`Disable Darkslayer Input Dpad Left`
-`Disable Darkslayer Input Dpad Right`
-Disables certain Darkslayer inputs.
 
 ## About
 
