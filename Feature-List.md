@@ -46,7 +46,7 @@ Honeycomb can be used without doing Twosome Time first by pressing Back>Forward>
 Rather than popping pins, Rose will delete them. Good for practicing things that don't use pins.
 
 `Easy JC`
-JC hitboxes are 1.5x bigger.
+JC hitboxes are 50% bigger.
 
 `Skip Pandora`
 Skips over Pandora when Gun Switching.
