@@ -52,7 +52,8 @@ JC hitboxes are 50% bigger.
 Skips over Pandora when Gun Switching.
 
 `Force Lucifer`
-Forces Lucifer to never unload. This stops rose despawning when you change weapon when landing, but can lead to unintentional Lucifer Glitches. 
+Forces Lucifer to never unload (even when you change weapon).
+- This stops rose despawning, so may also lead to unintentional instances of the Lucifer Glitch.
 
 `No Helmbreaker Knockback`
 Helm Breaker + Helm Splitter deal no knockback or knockdown and instead only stun the enemy.
