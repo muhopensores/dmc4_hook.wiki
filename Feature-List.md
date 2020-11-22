@@ -94,6 +94,7 @@ Dante gets infinite Sky Stars.
 `Slash Dimension`
 `Prop`
 `Shock`
+`Epidemic`
 `Omen`
 Make certain uncancellable moves of your choice, cancellable.
 
@@ -149,6 +150,9 @@ Forces enemies to use the ingame DMD AI, even on non DMD difficulties.
 
 `Enemies Attack Off-Screen`
 By default, most enemies won't start attacks unless they're being viewed by the camera. This disables that check.
+
+`DT Enemies Don't Stun`
+Stops enemies from receiving stun from most attacks
 
 ## Misc
 
