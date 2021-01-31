@@ -4,7 +4,7 @@
 Allows you to play the game in Borderless Window mode.
 
 `Save Config`
-Clicking this will save your current settings. Your settings will be applied next time you open the game.
+Clicking this will save your current settings. Your settings will be loaded next time you open the game.
 
 # Character
 
