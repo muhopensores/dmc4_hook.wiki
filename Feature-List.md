@@ -278,6 +278,9 @@ Allows you to change various camera options.
 `Increased Camera Sensitivity`
 Increases the camera rotation speed.
 
+`Disable Autocorrect When Attacking Camera Direction`
+By default, the camera will slowly try to rotate to behind the player when they attack towards the camera.
+
 ## About
 
 ## Devil May Cry 4 Trainer
