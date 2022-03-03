@@ -377,6 +377,9 @@ Twitch chat will pop up at the top left of your game window.
 # Debug
 View various details about the player character.
 
+`Disable Game Pause When Opening The Trainer`
+Stops the game speed being set to 0 when opening dmc4_hook.
+
 # About
 
 ## Devil May Cry 4 Trainer
