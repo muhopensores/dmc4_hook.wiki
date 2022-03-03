@@ -378,7 +378,7 @@ Twitch chat will pop up at the top left of your game window.
 View various details about the player character.
 
 `Disable Game Pause When Opening The Trainer`
-Stops the game speed being set to 0 when opening dmc4_hook.
+Stops the game speed being set to 0 when opening DMC4Hook.
 
 # About
 
