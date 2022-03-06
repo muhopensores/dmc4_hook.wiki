@@ -43,7 +43,13 @@ Forces enemies to use the ingame DMD AI, even on non DMD difficulties.
 `LDK With DMD`
 Start a mission on LDK with this enabled and you'll face DMD enemies rather than SOS enemies.
 
-`Enemies Attack Off-Screen`
+`Disable Chimera Blades`
+Stops the blades on chimera infected enemies from attacking.
+
+`No DTless Frost Escape`
+Disables Frost's combo breaker jumpout when outside of DT.
+
+`Enemies Attack Offscreen`
 By default, most enemies won't start attacks unless they're being viewed by the camera. This disables that check.
 
 `Custom Enemy Slot Limit`
@@ -80,14 +86,8 @@ Force enemies to use their lowest AI. This will completely stop some enemy types
 `Freeze Enemies`
 Freezes enemies, even if they're midair. Best used with infinite enemy HP.
 
-`Disable Chimera Blades`
-Stops the blades on chimera infected enemies from attacking.
-
 `Berial Daze`
 Sets Berial to his fireless Dazed state.
-
-`No DTless Frost Escape`
-Disables Frost's combo breaker jumpout when outside of DT.
 
 # Character
 
@@ -295,29 +295,34 @@ Skip Mission Outro Cutscenes.
 
 ## Misc
 
+`Force Nero/Dante`
+At the start of a level, you will spawn as whichever character is chcked. Does not work for M1.
+
+`No Auto Characters`
+Disables the Auto variants on the character select screen.
+
+`Slow Walk`
+Press and hold the Jump button to walk.
+
+`Ignore Red Seal Kill Requirements`
+Forces the BP Portal to appear and lets you pass Red Seals without killing enemies.
+
+## System
+
+`Background Input`
+The game will accept controller and keyboard inputs while tabbed out.
+
+`Display Messages`
+Toggle display of the messages that show up at the top left of the screen when pressing a hotkey etc.
+
 `Fast Game Load`
 The game will skip all opening screens and load the first save slot.
 
 `Fast Menu Fades`
 Skip the fades between some of the menus.
 
-`Focus Patch`
-The game will accept controller and keyboard inputs while tabbed out.
-
 `Override FPS Limit`
 If your FPS is set to unlocked, this will allow you to change the cap. Some things work differently at certain framerates, so this makes experimentation easier.
-
-`Character Change`
-At the start of a level, you will spawn as whichever character you didn't pick in the menu.
-
-`Slow Walk`
-Press and hold the Jump button to walk.
-
-`Auto Open Seals`
-Makes the BP Portal appear whenever, and lets you pass Red Seals without killing enemies.
-
-`Disable Last Enemy Zoom`
-Disables the camera zooming when one enemy is left alive.
 
 ## Speed
 
@@ -362,14 +367,17 @@ When pressing the camera reset button, the camera will be set to your left/right
 
 ## Twitch Integration
 
+`Get OAuth Password`
+Opens [https://twitchapps.com/tmi/](https://twitchapps.com/tmi/) to get your personal OAuth.
+
 `Connect To Twitch`
-`Disconnect To Twitch`
+`Disconnect From Twitch`
 After typing in your username and pasting your OAuth password, hit Connect To Twitch to log in.
 
-After typing in your details, make sure not to share your dmc4hook cfg, it is saved there.
+- After typing in your details, make sure not to share your dmc4hook cfg, it is saved there.
 
-`Viewers Can Vote On Random Gameplay Mods"
-Twitch viewers can vote on gameplay mods that pop up in chat.
+`Log In On Game Boot Automatically`
+DMC4Hook will press `Connect To Twitch` on game boot.
 
 `Relay Twitch Chat To Devil May Cry 4`
 Twitch chat will pop up at the top left of your game window.
