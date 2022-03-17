@@ -11,10 +11,16 @@ Clicking this will save your current settings. Your settings will be loaded next
 `Player Damage Multiplier`
 Enables or disables a damage multiplier. Less than 1 = you deal less damage than default, more than 1 = you deal more.
 
-`Infinite Health`
-Stops any entity's health from decreasing. By default this is hotkeyed to F1.
+`Infinite Health (All)`
+Disables any entity's health decreasing. By default this is hotkeyed to F1.
 
-`No Death`
+`Infinite Health (Player)`
+Disables the player's health decreasing.
+
+`Infinite Health (Enemy)`
+Disables enemy's health decreasing.
+
+`No Death (All)`
 Disables any entity dying while still allowing HP to drop. For practicing against enemies who have AI changes at different levels of HP.
 
 `One Hit Kill`
@@ -113,7 +119,30 @@ By default, the Target Switch button does nothing while holding the left stick (
 `Nero`
 By default, certain moves are locked behind a height threshold. If you're below that threshold, they cannot be started. This removes that limit.
 
-## Character Abilities
+## Shared Abilities
+
+`Fast Sprint`
+Go from Run to Speed faster, even if you're in battle.
+
+`No Helmbreaker Knockback`
+Helm Breaker + Helm Splitter deal no knockback or knockdown and instead only stun the enemy.
+
+`Easy JC`
+JC hitboxes are 50% bigger.
+
+`Free JC`
+Enemy Step anywhere in the room with an enemy.
+
+`No DT Cooldown`
+Disables the cooldown on leaving DT upon entering.
+
+`Noclip`
+You and enemies will ignore walls.
+
+`Quicksilver`
+Enable the Quicksilver hotkey.
+
+## Dante Abilities
 
 `Tracking Full House`
 If the lock on target is below you (more than 65 degrees), Full House will lock on and track to them like in 3 or 5.
@@ -138,32 +167,8 @@ Skips over Lucifer when Weapon switching.
 `Manual Twosome Time`
 Stops Twosome Time automatically aiming at enemies
 
-`No Helmbreaker Knockback`
-Helm Breaker + Helm Splitter deal no knockback or knockdown and instead only stun the enemy.
-
-`No DT Cooldown`
-Disables the cooldown on leaving DT upon entering.
-
-`Noclip`
-You and enemies will ignore walls.
-
-`Easy JC`
-JC hitboxes are 50% bigger.
-
-`Free JC`
-Enemy Step anywhere in the room with an enemy.
-
 `Fast Pandora`
 In DT, you can cycle through Pandora's grounded moves faster. This applies that change outside of DT.
-
-`Fast Sprint`
-Go from Run to Speed faster, even if you're in battle.
-
-`Active Block`
-Allows you to block incoming attacks while doing actions.
-
-`Nero Full House`
-(Currently) replaces Helm Splitter with a divekick, similar to Payline.
 
 `Instant Honeycomb`
 Honeycomb can be used without doing Twosome Time first by pressing Back>Forward>Style.
@@ -171,13 +176,27 @@ Honeycomb can be used without doing Twosome Time first by pressing Back>Forward>
 `Taunt Ecstasy`
 Pressing taunt in the air as Dante will perform ecstasy.
 
+`Active Block`
+Allows you to block incoming attacks while doing actions.
+
+`Release Always Stuns`
+Release with no meter will stun the enemy.
+
+## Nero Abilities
+
+`Nero Full House`
+(Currently) replaces Helm Splitter with a divekick, similar to Payline.
+
+`Increased Snatch Range`
+Triples the reach on Snatch.
+
 ## Shared Cheats
 
 `Infinite Revives`
-Revive whenever you die, for free.
+Revive on the spot whenever you die, for free.
 
-`Infinite Player Health`
-Stops only player health from decreasing.
+`Freeze Player HP To Max`
+Freezes player HP to max.
 
 `Infinite DT`
 Fills your DT Gauge and stops it from decreasing. By default this is hotkeyed to F2.
