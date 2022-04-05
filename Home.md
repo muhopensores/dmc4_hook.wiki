@@ -1,6 +1,6 @@
 # Welcome to the dmc4_hook wiki!
 
-### Installation and Twitch Integration Instructions can be found [here.](https://github.com/muhopensores/dmc4_hook/wiki/Installation-Instructions)
+### Installation and Twitch Setup Instructions can be found [here.](https://github.com/muhopensores/dmc4_hook/wiki/Installation-Instructions)
 
 ### For a list of features and explanations look [here.](https://github.com/muhopensores/dmc4_hook/wiki/Feature-List)
 
