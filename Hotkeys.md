@@ -6,4 +6,4 @@ The trainer uses Virtual-Key Codes. If you want to change a hotkey to for exampl
 
 VK_F1 = 0x70. Convert 0x70 to int using: https://www.rapidtables.com/convert/number/hex-to-decimal.html
 
-0x70 = 112. I find inf_hp_hotkey in dmc4_hook.cfg and set it to inf_hp_hotkey=112.
+0x70 = 112. I find `inf_hp_hotkey` in `dmc4_hook.cfg` (C:\Program Files (x86)\Steam\steamapps\common\Devil May Cry 4 default) and set it to `inf_hp_hotkey=112`.
