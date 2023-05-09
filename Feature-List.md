@@ -26,6 +26,12 @@ Disables any entity dying while still allowing HP to drop. For practicing agains
 `One Hit Kill`
 Enables one hit kill. This overrides the damage multiplier. By default this is hotkeyed to F3.
 
+`Infinite DT`
+Fills your DT Gauge and stops it from decreasing. By default this is hotkeyed to F2.
+
+`Infinite Revives`
+Revive on the spot whenever you die, for free.
+
 `Restore Enemy HP`
 Pressing lock on + taunt at the same time will restore all surrounding enemy's HP.
 
@@ -46,17 +52,20 @@ If you're playing a difficulty where enemies have access to Devil Trigger, they 
 `DMD Level AI`
 Forces enemies to use the ingame DMD AI, even on non DMD difficulties.
 
+`Frenzied Boss AI`
+Forces bosses to use the AI they usually use when low HP.
+
 `LDK With DMD`
 Start a mission on LDK with this enabled and you'll face DMD enemies rather than SOS enemies.
+
+`Enemies Attack Offscreen`
+By default, most enemies won't start attacks unless they're being viewed by the camera. This disables that check.
 
 `Disable Chimera Blades`
 Stops the blades on chimera infected enemies from attacking.
 
 `No DTless Frost Escape`
 Disables Frost's combo breaker jumpout when outside of DT.
-
-`Enemies Attack Offscreen`
-By default, most enemies won't start attacks unless they're being viewed by the camera. This disables that check.
 
 `Custom Enemy Slot Limit`
 Set how many enemies can attack at the same time. Default is usually 1.
@@ -86,9 +95,6 @@ Stops enemies from receiving stun from most attacks
 `Infinite Faust Cloak`
 Gives Faust Cloaks infinite HP.
 
-`Passive Enemies`
-Force enemies to use their lowest AI. This will completely stop some enemy types from attacking.
-
 `Freeze Enemies`
 Freezes enemies, even if they're midair. Best used with infinite enemy HP.
 
@@ -99,18 +105,18 @@ Sets Berial to his fireless Dazed state.
 
 ## Limit Removal
 
-`Remove Sword/Gun Switch Limit`
+`Sword & Gun Switch Limit`
 By default, there are short timers that must end before two sword or gun switches can be made consecutively. Without this timer, you can swap to distant weapons quickly and more easily do strings like Shotgun > JC > Ebony & Ivory shot.
 
-`Remove JC Limit`
+`Enemy Step Limit`
 By default, there is a short timer that must end before two Jump Cancels can be made consecutively. This cheat removes that timer and allows you to Jump Cancel as often as you want.
 - This makes certain sequences much easier. If you're learning the game, I recommend not using this to save getting into bad habits.
 
-`Remove Style Switch Limit`
+`Style Switch Limit`
 By default, there is a short timer that must end before two style switches can be made consecutively. This cheat removes that timer and allows you to Style Switch as often as you want.
 - You can buffer Style Switches behind this timer, which makes some techniques easier.
 
-`Remove Target Switch Limit`
+`Target Switch Limit`
 By default, the Target Switch button does nothing while holding the left stick (or WASD) in a direction. This removes that limit and allows you to target switch whenever.
 
 ## Height Restriction Removal
@@ -124,85 +130,32 @@ By default, certain moves are locked behind a height threshold. If you're below 
 `Fast Sprint`
 Go from Run to Speed faster, even if you're in battle.
 
-`No Helmbreaker Knockback`
+`No Helmbreaker Knockdown`
 Helm Breaker + Helm Splitter deal no knockback or knockdown and instead only stun the enemy.
 
-`Easy JC`
-JC hitboxes are 50% bigger.
+`Easy Enemy Step`
+Enemy Step hitboxes are 50% bigger.
 
-`Free JC`
+`Free Enemy Step`
 Enemy Step anywhere in the room with an enemy.
-
-`No DT Cooldown`
-Disables the cooldown on leaving DT upon entering.
 
 `Noclip`
 You and enemies will ignore walls.
 
-`Quicksilver`
-Enable the Quicksilver hotkey.
+`Disable Teleport Planes`
+Disable the planes that teleport you back to the stage when you noclip out of bounds
 
-## Dante Abilities
+`Lock Y Pos`
+Lock your height to explore beyond the environment more efficiently
 
-`Tracking Full House`
-If the lock on target is below you (more than 65 degrees), Full House will lock on and track to them like in 3 or 5.
-
-`Trick Down`
-Lets Dante Trick Down with his DMC5 input (back, forward, style).
-- If an enemy is directly above Dante, it may register your forward input as a back input and so queue a trick down.
-
-`Rose Removes Pins`
-Rather than popping pins, Rose will delete them. Good for practicing things that don't use pins.
-
-`Force Lucifer`
-Forces Lucifer to never unload (even when you change weapon).
-- This stops rose despawning, so may also lead to unintentional instances of the Lucifer Glitch.
-
-`Skip Pandora`
-Skips over Pandora when Gun switching.
-
-`Skip Lucifer`
-Skips over Lucifer when Weapon switching.
-
-`Manual Twosome Time`
-Stops Twosome Time automatically aiming at enemies
-
-`Fast Pandora`
-In DT, you can cycle through Pandora's grounded moves faster. This applies that change outside of DT.
-
-`Instant Honeycomb`
-Honeycomb can be used without doing Twosome Time first by pressing Back>Forward>Style.
-
-`Taunt Ecstasy`
-Pressing taunt in the air as Dante will perform ecstasy.
-
-`Active Block`
-Allows you to block incoming attacks while doing actions.
-
-`Release Always Stuns`
-Release with no meter will stun the enemy.
-
-## Nero Abilities
-
-`Nero Full House`
-(Currently) replaces Helm Splitter with a divekick, similar to Payline.
-
-`Increased Snatch Range`
-Triples the reach on Snatch.
-
-## Shared Cheats
-
-`Infinite Revives`
-Revive on the spot whenever you die, for free.
-
-`Freeze Player HP To Max`
-Freezes player HP to max.
-
-`Infinite DT`
-Fills your DT Gauge and stops it from decreasing. By default this is hotkeyed to F2.
+`No DT Cooldown`
+Disables the cooldown on leaving DT upon entering.
 
 `Infinite Air Hike`
 Infinite Air Hikes.
+
+`Quicksilver`
+Enable the Quicksilver hotkey.
 
 `Big Head Mode`
 Head size scales with style.
@@ -213,21 +166,16 @@ Body size scales with style.
 `SUPERHOT Mode`
 Enemy speed scales with your movement speed.
 
-## Dante Cheats
+## Nero Abilities
 
-`Infinite Trick Range`
-Removes the limit on how far you can travel when you Trick.
+`Payline`
+Gives Nero a divekick action like in DMC5.
 
-`Infinite Sky Stars`
-Dante gets infinite Sky Stars.
+`Remap Helm Splitter`
+Enabled by Payline, this remaps Helm Splitter to back+melee like in DMC5.
 
-`Infinite Dreadnought`
-Dante's Dreadnought mode is activated and will stay on until this option is unticked.
-
-`Increased RG Gain`
-Applies a multiplier to RG gain, making it match 3.
-
-## Nero Cheats
+`Increased Snatch Range`
+Triples the reach on Snatch.
 
 `Infinite Table Hopper`
 Infinite Table Hoppers, only when triggered like usual.
@@ -235,18 +183,119 @@ Infinite Table Hoppers, only when triggered like usual.
 `Infinite Calibur`
 Allows you to Calibur multiple times without needing to reset air actions.
 
+## Dante Abilities
+
+`Tracking Full House`
+If the lock on target is below you (more than 65 degrees), Full House will lock on and track to them like in 3 or 5.
+
+`Trick Down`
+Lets Dante Trick Down with his DMC5 input (back, forward, style).
+- If an enemy is directly above Dante, it may register your forward input as a back input and so queue a trick down.
+
+`Skip Shotgun`
+Skips over Shotgun when Gun switching.
+
+`Skip Gilgamesh`
+Skips over Gilgamesh when Weapon switching.
+
+`Skip Pandora`
+Skips over Pandora when Gun switching.
+
+`Skip Lucifer`
+Skips over Lucifer when Gun switching.
+
+`Manual Twosome Time`
+Stops Twosome Time automatically aiming at enemies
+
+`Fast Pandora`
+In DT, you can cycle through Pandora's grounded moves faster. This applies that change outside of DT.
+
+`Instant Honeycomb`
+Honeycomb can be used without doing Twosome Time first by pressing Back>Forward>Style.
+
+`Faster Round Trip Charge`
+Halves the time it takes to charge Round Trip
+
+`Active Block`
+Allows you to block incoming attacks while doing actions.
+
+`Release Always Stuns`
+Release with no meter will stun the enemy.
+
+`Infinite Trick Range`
+Removes the limit on how far you can travel when you Trick.
+
+`Instant Trick`
+Skips one part of the trick animation.
+
+`Infinite Sky Stars`
+Dante gets infinite Sky Stars.
+
+`Infinite Dreadnought`
+Dante's Dreadnought mode is activated and will stay on until this option is unticked.
+
+`Fast Quick Drive`
+Quick Drive skips the initial slash
+
+`Easy Quick Drive`
+Prop is cancellable into Quick Drive until frame 7.
+
+`Increased RG Gain`
+Applies a multiplier to RG gain, making it match 3.
+
+`Decreased Backslide Turn Speed`
+Reduces turn speed on Backslide to make it easier to land without the need of a buffer
+
+`Auto Facing Sky Star`
+Sky star will auto face the enemy you're locked on to.
+
+`Disable DT Stinger`
+Disable DT Stinger.
+
+`High Time Weapon Switch`
+Changing weapons early while holding High Time will still allow you to do the held variant.
+
+## Lucifer
+
+`Rose Removes Pins`
+Rather than popping pins, Rose will delete them. Good for practicing things that don't use pins.
+
+`Infinite Pin Timer`
+Pins will only despawn when you hit either the pin limit or throw a rose.
+
+`Force Lucifer`
+Forces Lucifer to never unload (even when you change weapon).
+- This stops rose despawning, so may also lead to unintentional instances of the Lucifer Glitch.
+
+`Taunt Ecstasy`
+Pressing taunt in the air as Dante will perform ecstasy.
+
+## Rose
+
+`Rose Survives Enemies`
+Rose will hit the enemy and then continue past the enemy.
+
+`Rose Survives Objects`
+Rose will sit on whatever surface it lands on until its timer expires.
+
+`Infinite Rose Timer`
+Rose will only despawn when colliding with something or having another placed.
+
 ## Selective Cancels
 
 `Ecstasy`
-`Argument`
 `Kick 13`
-`Slash Dimension`
 `Prop`
 `Shock`
+`Slash Dimension`
+`DT Pin Up Part 2`
+
+`Argument`
 `Omen`
 `Epidemic`
+`Argument`
 `Gun Stinger`
-`DT Pin Up Part 2`
+
 Make certain uncancellable moves of your choice cancellable.
 
 - More options based on requests will be added in future updates, along with timers for more appropriate/legitimate feeling cancel windows.
@@ -263,7 +312,7 @@ Disables certain Darkslayer inputs.
 
 ## Area Jump
 
-`Bloody Palace Floor TeleportsFloor`
+`Bloody Palace Floor Teleports`
 Type in which BP floor you want to teleport to then hit Go to be teleported to that stage.
 
 `Mission Area Teleports`
@@ -300,6 +349,9 @@ Hides the Style display.
 `Style Dial Only`
 Hides every element of the HP HUD other than the style dial.
 
+`Never Hide Weapons HUD`
+Disables the fade out on the weapon switch UI.
+
 ## Cutscenes
 
 `Disable Camera Events`
@@ -314,8 +366,9 @@ Skip Mission Outro Cutscenes.
 
 ## Misc
 
-`Force Nero/Dante`
-At the start of a level, you will spawn as whichever character is chcked. Does not work for M1.
+`Force Nero`
+`Force Dante`
+At the start of a level, you will spawn as whichever character is checked. Does not work for M1.
 
 `No Auto Characters`
 Disables the Auto variants on the character select screen.
@@ -326,13 +379,22 @@ Press and hold the Jump button to walk.
 `Ignore Red Seal Kill Requirements`
 Forces the BP Portal to appear and lets you pass Red Seals without killing enemies.
 
+## dmc4_hook
+
+`Keyboard Navigation`
+`Gamepad Navigation`
+Enable keyboard/gamepad navigation throughout dmc4_hook's menu.
+
+`Display Messages`
+Toggle display of the messages that show up at the top left of the screen when pressing a hotkey etc.
+
 ## System
 
 `Background Input`
 The game will accept controller and keyboard inputs while tabbed out.
 
-`Display Messages`
-Toggle display of the messages that show up at the top left of the screen when pressing a hotkey etc.
+`Disable Keyboard Input`
+Disables your keyboard, useful when using background input.
 
 `Fast Game Load`
 The game will skip all opening screens and load the first save slot.
@@ -340,16 +402,27 @@ The game will skip all opening screens and load the first save slot.
 `Fast Menu Fades`
 Skip the fades between some of the menus.
 
+`Fast BP Fade`
+Skips the BP load fade.
+
 `Override FPS Limit`
 If your FPS is set to unlocked, this will allow you to change the cap. Some things work differently at certain framerates, so this makes experimentation easier.
 
 ## Speed
 
 `Turbo Value`
+`Game Speed`
+`Global Speed`
 `Room Speed`
 `Player Speed`
 `Enemy Speed`
 Allows you to change various game speeds independent of one another.
+
+`Disable Game Pause when opening the trainer`
+The game will not pause when opening the trainer.
+
+`Force Custom Turbo`
+The other speed options are overwritten every room change. This turbo will remain.
 
 ## Camera
 
@@ -384,6 +457,17 @@ When above the locked on enemy, the camera will look down.
 `Right Side Reset`
 When pressing the camera reset button, the camera will be set to your left/right.
 
+## Random Timed Gameplay Mods
+
+`Mod Timer`
+How long the random mod will last.
+
+`Cooldown Timer`
+How long before the next mod starts.
+
+`Random mutator mode`
+Activate random spicy gameplay mods on a timer without connecting to Twitch.
+
 ## Twitch Integration
 
 `Get OAuth Password`
@@ -398,32 +482,52 @@ After typing in your username and pasting your OAuth password, hit Connect To Tw
 `Log In On Game Boot Automatically`
 DMC4Hook will press `Connect To Twitch` on game boot.
 
+`Chaos Mode`
+Anybody in chat can spawn/edit things in your game with chat commands.
+
+`Vote Mode`
+Chat is given a few options to vote between and commands outside of those are ignored.
+
 `Relay Twitch Chat To Devil May Cry 4`
 Twitch chat will pop up at the top left of your game window.
 
 # Debug
-View various details about the player character.
+`Try respawning stuff`
+Respawn enemies that spawned in your current room.
+
+`Respawn enemies when visiting the same room mulitple times`
+When revisiting room, enemies will correctly respawn.
+- This option will break mission scoring.
+
+`WIP HDD file priority outside of .arc`
+The game will look for files outside of arcs before looking inside.
 
 `Disable Game Pause When Opening The Trainer`
 Stops the game speed being set to 0 when opening DMC4Hook.
 
+`Show Pin Timers`
+Opens up a UI when pins are placed that shows the time remaining on each pin.
+
+`Display Player Stats`
+View various details about the player character.
+
+`Display Enemy Stats`
+View various details about the currently loaded Enemies.
+
+`Display Boss Stats`
+View various details about the currently loaded Boss.
+
+`Enable Save/Load hotkeys`
+By default these are home, end, page up, page down. These allow you to save and load an enemy's state and position.
+
+`Saved info`
+Allows you to see what you saved with hotkeys.
+
+`Self Advertisement`
+Thank you for supporting dmc4_hook.
+
+# Hotkeys
+Edit any hotkey.
+
 # About
-
-## Devil May Cry 4 Trainer
-
-`socks`
-`Mstislav Capusta`
-`SSSiyan`
-
-## Special Thanks:
-
-`Whirling`
-`Terrutas`
-`Boey`
-`DelusionaryKiller`
-`DJMalice`
-`cheburrat0r`
-
-`endneo`
-`CrazyMelody`
-`Dlupx`
+Shows credits and licenses.
