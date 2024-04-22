@@ -2,7 +2,7 @@
 
 **This trainer currently only works on the Vanilla version of the game.**
 
-0. Download the latest dll [here](https://github.com/muhopensores/dmc4_hook/releases)
+0. Download the latest dll [here](https://github.com/muhopensores/dmc4_hook/releases) (dinput8.dll)
 
 1. Copy `dinput8.dll` to the DMC4 root folder, next to your exe.
 
