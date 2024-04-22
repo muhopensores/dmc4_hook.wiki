@@ -1,3 +1,5 @@
+# This is no longer maintained but will be left here as a demo of some of the features 4hook includes. These have since been added to helpmarkers within the program.
+
 `Borderless Window`
 Allows you to play the game in Borderless Window mode.
 
