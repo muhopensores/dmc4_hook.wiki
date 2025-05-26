@@ -1,3 +1,4 @@
+EroticizedBunnyGirls — 18:05
 - Moves can have multiple entries in a table, for additional rules. Example: Lucifer 1 has two entries.
 - Entry index is not an issue and doesn't appear to be referenced by anything.
 - **uPlayer::yCancelINFO** for relevant stuff in the .hpp
