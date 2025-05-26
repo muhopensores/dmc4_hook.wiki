@@ -48,6 +48,16 @@ Explanation:
 - The first rule, means that RebB1 cancel is only available after "C_NORM1" opens. Anything before that, the 00 window, would get you the rest of combo A.
 - The second array specifies the moveID which the window it's referencing in Cancel0 pertains to. So basically this says "The thing before this? Yeah, i mean that specifically for RebA1's NORM1 window"
 
+**Layering overrides:**
+It is possible to set more than one override per entry. You could, for example, add "04000005" to RebA1's Cancel2, and now RebA1 would be able to be executed during any attack's "C_JUMP" window.
+
+As some moves have their C_JUMP before C_NORM1, this means that in moves like Coyote shot, you'd be able to cancel into a rebellion attack faster than normal.
+
+**Overrides for specific MoveIDs:**
+Setting a moveID reference after an override, will restrict the override only to that specific move's window.
+ie: 06000001 - 04000005 - XX000002
+Means that only during Move [XX], this entry will cancel on the 04 window.
+
 Final random notes:
 - Nero's pause shit is structured a bit different, I suspect because you can buy his upgraded combos. His normal A combo has an override for the pause timing, to cover the scenario before you acquire those moves.
 - His ComboA1 is the only attack to reference C_NORM2 cancel window.
