@@ -4,7 +4,7 @@
 CancelID thingies are composed of 32bits, with one 8 bit value at the start, and 3 single bits at the end:
 
 ```
-unsigned int cmdNo : 1 /* start 0 */ /* public */; // 0x00000000
+    unsigned int cmdNo : 1 /* start 0 */ /* public */; // 0x00000000
     unsigned int cmdId : 1 /* start 1 */ /* public */; // 0x00000000
     unsigned int cmdOr : 1 /* start 2 */ /* public */; // 0x00000000
     unsigned int dmy : 21 /* start 3 */ /* public */; // 0x00000000
@@ -18,7 +18,7 @@ The 3 bits at the end determine what the int at the start "means".
 
 CmdNo and CmdOr both use the same table of valid values:
 ```
-C_NORM0 = 0x0,
+    C_NORM0 = 0x0,
     C_NORM1 = 0x1,
     C_NORM2 = 0x2,
     C_COMMAND = 0x3,
